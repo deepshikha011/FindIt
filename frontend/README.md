@@ -2,7 +2,7 @@
 
 [Full setup](../README.md) · [API reference](../docs/API.md) · [File guide](../docs/FILES.md)
 
-Run these commands from this folder with Node 22 and npm.
+Run these commands from this folder with Node 22.18 or newer in the 22.x line and npm.
 
 ```sh
 npm ci

@@ -59,7 +59,7 @@ The system uses the structured score alone when Jina is unavailable. Scores of 6
 
 ## Quick start
 
-Use JDK 21, Node.js 22.16 or a compatible newer 22.x release, npm and PostgreSQL. The Maven wrapper is included. Run from the repository root in PowerShell.
+Use JDK 21, Node.js 22.18 or a compatible newer 22.x release, npm and PostgreSQL. The Maven wrapper is included. Run from the repository root in PowerShell.
 
 ```powershell
 git clone https://github.com/deepshikha011/FindIt.git

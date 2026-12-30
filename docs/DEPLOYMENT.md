@@ -19,7 +19,7 @@ Use a secret manager to generate a random Base64 JWT signing key. Keep productio
 
 ## 2. Build from a clean checkout
 
-Use JDK 21, the included Maven wrapper, Node 22 and the committed npm lockfile. On Linux use `bash mvnw` instead of the Windows wrapper.
+Use JDK 21, the included Maven wrapper, Node 22.18 or newer in the 22.x line and the committed npm lockfile. On Linux use `bash mvnw` instead of the Windows wrapper.
 
 ```powershell
 .\mvnw.cmd -B verify
